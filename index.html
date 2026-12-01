@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TechTutor - Your AI Tutor</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<style>
+:root{
+  --blue:#1257d6; --blue-dark:#0b3fa8; --blue-soft:#dbe6fb; --blue-pale:#eef3fc;
+  --orange:#f47a20; --ink:#14213d; --muted:#6b7a99; --line:#d5def0; --bg:#f1f4fa;
+}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif;background:var(--bg);color:var(--ink);display:flex;align-items:center;justify-content:center;padding:20px}
+.app{
+  display:flex;
+  width:100%;
+  max-width:1150px;
+  height:780px;
+  max-height:calc(100vh - 40px);
+  background:transparent;
+  gap:16px;
+  box-shadow:none;
+  align-items:stretch;
+  overflow:hidden;
+}
+
+/* sidebar */
+.side{
+  width:290px;
+  flex-shrink:0;
+  background:#fff;
+  border-radius:22px;
+  box-shadow:0 18px 50px rgba(20,33,61,.15);
+  display:flex;
+  flex-direction:column;
+  padding:22px 16px;
+}
+.logo{display:flex;align-items:center;
+  gap:10px;font-size:26px;font-weight:800;
+  letter-spacing:-.5px;
+  margin-bottom:22px;
+  padding:0 6px}
+
+.logo img{width:46px;
+  height:46px;
+  border-radius:50%}
+.logo sup{font-size:10px;background:var(--orange);color:#fff;padding:2px 6px;border-radius:8px;font-weight:700;margin-left:-4px;align-self:flex-start}
+#newChat{background:var(--blue-soft);color:var(--blue-dark);border:0;border-radius:12px;padding:13px;font-size:16px;font-weight:600;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px}
+#newChat:hover{background:#c9d9f8}
+.sec{margin:22px 6px 8px;color:var(--muted);font-size:14px}
+#history{flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:4px}
+.item{display:flex;align-items:center;gap:10px;padding:11px 12px;border-radius:10px;cursor:pointer;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-left:3px solid transparent}
+.item:hover{background:var(--blue-pale)}
+.item.active{background:var(--blue-soft);border-left-color:var(--orange);font-weight:600}
+.item span{overflow:hidden;text-overflow:ellipsis}
+.empty{color:var(--muted);font-size:14px;padding:6px 12px}
+.profile{display:flex;align-items:center;gap:12px;padding:14px 6px 0;border-top:1px solid var(--line)}
+.avatar{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--orange),var(--blue));color:#fff;display:grid;place-items:center;font-weight:700}
+.profile b{display:block;font-size:15px}.profile small{color:var(--muted)}
+
+/* main */
+.main{
+  flex:1;
+  display:flex;
+  flex-direction:column;
+  min-width:0;
+  background:#fff;
+  border-radius:22px;
+  box-shadow:0 18px 50px rgba(20,33,61,.15);
+  overflow:hidden;
+  height:100%;
+  min-height:0;
+}
+.head{border-radius:22px 22px 0 0;}
+.head{background:var(--blue);color:#fff;padding:16px 22px;display:flex;align-items:center;gap:14px}
+#menu{display:none;background:none;border:0;color:#fff;font-size:26px;cursor:pointer}
+.bot img{width:48px;height:48px;border-radius:50%;background:#fff;box-shadow:0 0 0 3px rgba(255,255,255,.35);display:block}
+.head h1{font-size:20px;font-weight:700}
+.head p{font-size:14px;opacity:.9;margin-top:2px}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#4ade80;margin-right:6px}
+#log{flex:1;overflow-y:auto;padding:22px;background:var(--blue-pale);display:flex;flex-direction:column;gap:6px}
+.row{display:flex;flex-direction:column;max-width:78%}
+.row.u{align-self:flex-end;align-items:flex-end}
+.row.b{align-self:flex-start;flex-direction:row;gap:10px;align-items:flex-start}
+.row .col{display:flex;flex-direction:column;min-width:0}
+.av{width:36px;height:36px;border-radius:50%;flex-shrink:0;box-shadow:0 1px 4px rgba(20,33,61,.2);background:#fff}
+.bubble{padding:12px 16px;border-radius:16px;line-height:1.5;font-size:16px;overflow-wrap:anywhere}
+.u .bubble{background:#fff;box-shadow:0 1px 3px rgba(20,33,61,.1);border-bottom-right-radius:4px}
+.b .bubble{background:#fff;border:1.5px solid #9db8ee;border-bottom-left-radius:4px}
+.bubble ul{margin:6px 0 0 20px}.bubble li{margin:3px 0}.bubble p+p{margin-top:8px}
+.time{font-size:12px;color:var(--muted);margin:4px 6px 10px}
+.welcome{margin:auto;text-align:center;color:var(--muted);max-width:360px;line-height:1.5}
+.welcome img{width:84px;height:84px;border-radius:50%;margin-bottom:12px;box-shadow:0 4px 14px rgba(20,33,61,.18)}
+.welcome h2{color:var(--ink);font-size:22px;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}
+.chips button{border:1px solid var(--line);background:#fff;color:var(--blue-dark);padding:8px 14px;border-radius:20px;font-size:14px;cursor:pointer}
+.chips button:hover{background:var(--blue-soft)}
+.typing span{display:inline-block;width:7px;height:7px;border-radius:50%;background:#7b93c9;margin:0 2px;animation:blink 1.2s infinite}
+.typing span:nth-child(2){animation-delay:.2s}.typing span:nth-child(3){animation-delay:.4s}
+@keyframes blink{0%,80%,100%{opacity:.25}40%{opacity:1}}
+.bar{display:flex;gap:12px;padding:16px 22px;background:#fff;border-top:1px solid var(--line)}
+#msg{flex:1;padding:14px 18px;border:1.5px solid var(--line);border-radius:14px;font-size:16px;outline:none;font-family:inherit}
+#msg:focus{border-color:var(--blue)}
+#send{background:var(--orange);color:#fff;border:0;border-radius:14px;padding:0 24px;font-size:16px;font-weight:700;cursor:pointer}
+#send:hover{background:#e06a12}#send:disabled{opacity:.6;cursor:default}
+button:focus-visible,.item:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+
+@media(max-width:760px){
+  body{padding:0}.app{border-radius:0;height:100%}
+  .side{position:fixed;inset:0 auto 0 0;z-index:5;transform:translateX(-100%);transition:transform .2s;box-shadow:6px 0 24px rgba(0,0,0,.2)}
+  .side.open{transform:none}#menu{display:block}.row{max-width:90%}
+}
+@media(prefers-reduced-motion:reduce){.side{transition:none}.typing span{animation:none}}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="side" id="side">
+    <div class="logo">
+      <img data-logo alt="TechTutor logo">TechTutor<sup>AI</sup>
+    </div>
+    <button id="newChat">+ New Chat</button>
+    <div class="sec">Your chats</div>
+    <div id="history"></div>
+    <div class="profile"><div class="avatar">S</div><div><b>Student</b><small>Free Plan</small></div></div>
+  </aside>
+
+  <section class="main">
+    <header class="head">
+      <button id="menu" aria-label="Open chats">&#9776;</button>
+      <div class="bot"><img data-logo alt="TechTutor"></div>
+      <div><h1>TechTutor - Your AI Tutor</h1><p><span class="dot"></span>Online &bull; Ready to help</p></div>
+    </header>
+    <div id="log" aria-live="polite"></div>
+    <div class="bar">
+      <input id="msg" placeholder="Ask anything..." autocomplete="off" maxlength="500">
+      <button id="send">Send</button>
+    </div>
+  </section>
+</div>
+
+<script>
+const LOGO = "logo1.jpeg"
+const API_URL = "https://fpkatpw56uzi5nj5u34dwfh4p40wyvqz.lambda-url.eu-north-1.on.aws/";
+const KEY = "techtutor_chats_v1";
+const log = document.getElementById("log"), box = document.getElementById("msg"),
+      sendBtn = document.getElementById("send"), hist = document.getElementById("history"),
+      side = document.getElementById("side");
+
+let chats = [], current = null;
+document.querySelectorAll("[data-logo]").forEach(i => i.src = LOGO);
+
+function load(){ try{ chats = JSON.parse(localStorage.getItem(KEY)) || []; }catch(e){ chats = []; } }
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify(chats)); }catch(e){} }
+const uid = () => Math.random().toString(36).slice(2) + Date.now().toString(36);
+const now = () => new Date().toLocaleTimeString([], {hour:"numeric", minute:"2-digit"});
+
+function esc(s){ return s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+function render(text){
+  const lines = esc(text).split("\n"); let out = "", list = false;
+  for(const raw of lines){
+    const l = raw.replace(/\*\*(.+?)\*\*/g, "<b>$1</b>"), m = l.match(/^\s*(?:[-*\u2022]|\d+\.)\s+(.*)/);
+    if(m){ if(!list){ out += "<ul>"; list = true; } out += "<li>" + m[1] + "</li>"; }
+    else{ if(list){ out += "</ul>"; list = false; } if(l.trim()) out += "<p>" + l + "</p>"; }
+  }
+  return out + (list ? "</ul>" : "");
+}
+
+function addMsg(role, text, time){
+  const w = document.createElement("div"); w.className = "row " + role;
+  const b = document.createElement("div"); b.className = "bubble";
+  b.innerHTML = role === "b" ? render(text) : "<p>" + esc(text) + "</p>";
+  const t = document.createElement("div"); t.className = "time"; t.textContent = time;
+  if(role === "b"){
+    const a = document.createElement("img"); a.className = "av"; a.src = LOGO; a.alt = "";
+    const c = document.createElement("div"); c.className = "col"; c.append(b, t); w.append(a, c);
+  }else{ w.append(b, t); }
+  log.appendChild(w); log.scrollTop = log.scrollHeight; return w;
+}
+
+function showWelcome(){
+  log.innerHTML = '<div class="welcome"><img src="' + LOGO + '" alt=""><h2>Hi, I am TechTutor</h2>Ask me about engineering, maths, programming or cloud, and I will explain it step by step.<div class="chips"></div></div>';
+  const chips = log.querySelector(".chips");
+  ["Explain Ohm's law", "What is a stack in C?", "What is Bayes' theorem?"].forEach(q=>{
+    const b = document.createElement("button"); b.textContent = q;
+    b.onclick = () => { box.value = q; send(); }; chips.appendChild(b);
+  });
+}
+
+function drawHistory(){
+  hist.innerHTML = "";
+  if(!chats.length){ hist.innerHTML = '<div class="empty">No chats yet</div>'; return; }
+  chats.forEach(c=>{
+    const d = document.createElement("div"); d.className = "item" + (c === current ? " active" : "");
+    d.tabIndex = 0; d.innerHTML = "<span>\uD83D\uDCAC</span><span></span>";
+    d.lastChild.textContent = c.title; d.onclick = () => open(c);
+    d.onkeydown = e => { if(e.key === "Enter") open(c); }; hist.appendChild(d);
+  });
+}
+
+function open(c){
+  current = c; log.innerHTML = ""; side.classList.remove("open");
+  if(!c.messages.length) showWelcome();
+  c.messages.forEach(m => addMsg(m.role, m.text, m.time));
+  drawHistory();
+}
+
+function newChat(){
+  const c = {id: uid(), title: "New chat", messages: []};
+  chats.unshift(c); save(); open(c); box.focus();
+}
+
+async function send(){
+  const m = box.value.trim(); if(!m || sendBtn.disabled) return;
+  if(!current) newChat();
+  if(!current.messages.length){ log.innerHTML = ""; current.title = m.slice(0, 40); }
+  box.value = ""; sendBtn.disabled = true;
+  const um = {role:"u", text:m, time:now()}; current.messages.push(um); addMsg("u", um.text, um.time);
+  drawHistory();
+  const w = addMsg("b", "", ""); w.querySelector(".bubble").innerHTML = '<span class="typing"><span></span><span></span><span></span></span>';
+  let reply;
+  try{
+    const r = await fetch(API_URL, {method:"POST", headers:{"Content-Type":"application/json"},
+      body: JSON.stringify({session_id: current.id, message: m})});
+    reply = (await r.json()).reply || "No reply received.";
+  }catch(e){ reply = "Could not reach the server. Check your connection and try again."; }
+  w.remove();
+  const bm = {role:"b", text:reply, time:now()}; current.messages.push(bm); addMsg("b", bm.text, bm.time);
+  save(); sendBtn.disabled = false; box.focus();
+}
+
+document.getElementById("newChat").onclick = newChat;
+document.getElementById("menu").onclick = () => side.classList.toggle("open");
+sendBtn.onclick = send;
+box.addEventListener("keydown", e => { if(e.key === "Enter") send(); });
+
+load();
+if(chats.length) open(chats[0]); else newChat();
+</script>
+</body>
+</html>
